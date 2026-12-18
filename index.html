@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#1c1410">
 <meta property="og:type" content="website">
 <meta property="og:title" content="10 años desde la U · Navidad en Casa de Pablo 🕯️🍻">
-<meta property="og:description" content="Desde 2016 y más de 5 Navidades de tradición. Viernes 25 de diciembre · 2:00 PM. Por lo vivido y por los que ya no están.">
+<meta property="og:description" content="Viernes 25 de diciembre · 2:00 AM. Una Navidad más juntos, deseando que vengan muchas más. Por lo vivido y por los que ya no están.">
 <style>
 :root{
   --bg1:#1c1410;--bg2:#4a2511;--text:#fff6ea;--gold:#ffd97d;
@@ -86,7 +86,7 @@ p.sub{font-size:1.08rem;opacity:.92;margin:.5em 0 1em;line-height:1.5}
 <body>
 <div id="lights"></div>
 <div id="santa">🎅🛷🦌</div>
-<div id="santaMsg">🎅 ¡Jo, jo, jo! ¡10 años desde la U en 2016 y más de 5 Navidades en casa de Pablo! 🍻</div>
+<div id="santaMsg">🎅 ¡Jo, jo, jo! ¡Una Navidad más en casa de Pablo a las 2:00 AM! 🍻</div>
 <button id="mute" aria-label="Activar o silenciar música">🔊</button>
 <div id="game"><div id="hud"><span id="gl"></span><span id="gs"></span></div><div id="hint"></div><div id="basket">🧺</div></div>
 <main>
@@ -94,8 +94,8 @@ p.sub{font-size:1.08rem;opacity:.92;margin:.5em 0 1em;line-height:1.5}
     <div style="font-size:2rem">✨ 🎓 🕯️ 🍻 ✨</div>
     <div class="pill">2016 – 2026 · 10 años de amistad</div>
     <h1>¡Feliz Navidad,<br>amigos!</h1>
-    <div class="tag">Más de 5 Navidades · Casa de Pablo</div>
-    <p class="sub">Nacimos como grupo en la U en 2016<br>y seguimos unidos para brindar, recordar y agradecer.</p>
+    <div class="tag">Una Navidad más · Casa de Pablo</div>
+    <p class="sub">Nos juntamos en la U en 2016.<br>Ya es una Navidad más juntos, deseando que vengan muchas más.</p>
     <button id="bigGift" aria-label="Abrir invitación">🍻</button>
     <button class="cta" id="btn">Abrir la invitación y jugar</button>
   </section>
@@ -103,24 +103,24 @@ p.sub{font-size:1.08rem;opacity:.92;margin:.5em 0 1em;line-height:1.5}
     <div id="tree">🎄</div>
     <div class="pill">Grupo de la U · 2016 – 2026</div>
     <h1>¡La Tradición<br>Continúa!</h1>
-    <div class="tag">Gracias por estos 10 años de amistad 🥂</div>
+    <div class="tag">Una Navidad más, deseando que vengan muchas más 🥂</div>
     <div class="event-box">
       <div class="event-row"><span class="ic">📅</span><div><strong>Fecha:</strong> Viernes 25 de diciembre de 2026</div></div>
-      <div class="event-row"><span class="ic">🕑</span><div><strong>Hora:</strong> 2:00 PM (para empezar el brindis con calma)</div></div>
+      <div class="event-row"><span class="ic">🕑</span><div><strong>Hora:</strong> 2:00 AM (la madrugada del 25, saliendo de Nochebuena)</div></div>
       <div class="event-row"><span class="ic">📍</span><div><strong>Lugar:</strong> Casa de Pablo — nuestra sede oficial</div></div>
-      <div class="event-row"><span class="ic">🎓</span><div><strong>Tradición:</strong> Más de 5 Navidades juntos, unidos desde la U en 2016</div></div>
+      <div class="event-row"><span class="ic">🎓</span><div><strong>Tradición:</strong> Unidos desde la U en 2016, compartiendo una Navidad más</div></div>
     </div>
     <div class="tribute">
       <span class="candle">🕯️</span>
       <h2>Un brindis al cielo</h2>
       <p>Esta Navidad también honramos a los amigos que caminaron con nosotros y ya no están físicamente. Aunque hoy falten en la mesa, nunca faltan en nuestra memoria, en las historias que seguimos contando ni en el primer trago que levantamos por ellos.</p>
     </div>
-    <div class="note">📜 10 años de historia, gratitud y tradición…</div>
+    <div class="note">📜 Gratitud, recuerdos y nuestra tradición…</div>
     <p class="sub">Abre las seis cajas y lee la carta que les escribí</p>
     <button class="cta" id="letterBtn">💌 Leer mi carta para ustedes</button>
     <div id="grid"></div>
     <div id="count"></div>
-    <div id="final">10 años desde que nos juntamos en la U en 2016 y más de 5 Navidades manteniendo la tradición.<br>Nos vemos el viernes 25 de diciembre a las 2:00 PM en casa de Pablo.<br>¡Por los que estamos y por los que brindan desde el cielo! 🕯️🍻🎄</div>
+    <div id="final">Una Navidad más desde que nos juntamos en la U en 2016, y deseando que vengan muchas más.<br>Gracias porque, aunque no nos veamos o nos veamos poco, han sido increíbles conmigo y siempre he contado con su apoyo.<br>Nos vemos el viernes 25 de diciembre a las 2:00 AM en casa de Pablo. 🕯️🍻🎄</div>
   </section>
 </main>
 <div id="modal"><div class="card"><div class="e" id="me"></div><p id="mt"></p><button id="mc">Cerrar</button></div></div>
@@ -129,14 +129,14 @@ p.sub{font-size:1.08rem;opacity:.92;margin:.5em 0 1em;line-height:1.5}
 "use strict";
 var $=function(i){return document.getElementById(i)};
 var msgs=[
-  ["🎓","En 2016 nos juntamos en la U entre clases, proyectos, apuntes y desvelos. Quién iba a pensar que ese mismo grupo iba a seguir unido 10 años después, convirtiéndose en amigos de los que no se pierden."],
-  ["🕯️","El primer brindis de la tarde va hacia el cielo, por los amigos que se nos adelantaron. Compartimos sueños y risas con ellos, y su lugar sigue reservado en cada historia y en cada 25 de diciembre."],
-  ["📅","Ya pasaron más de 5 Navidades repitiendo esta cita sagrada en casa de Pablo. El calendario avanza, las responsabilidades crecen, pero cada 25 a las 2:00 PM volvemos a estar juntos como siempre."],
-  ["🙏","De verdad, gracias por ser mis amigos durante toda esta década. Por estar en los triunfos, aguantar los días pesados y demostrar que la amistad que nació en 2016 era para toda la vida."],
-  ["😂","Y como manda la tradición: volverán las mismas anécdotas de la U contadas como si hubieran pasado ayer, las bromas que nadie olvida y la eterna promesa de llegar puntual a las 2:00 PM… aunque vengan con sueño del 24. 😂🍻"],
-  ["🎄","Que esta tradición nunca muera. Por muchos años más volviendo a casa de Pablo cada Navidad, con salud, trabajo, paz y la misma hermandad con la que empezamos en 2016."]
+  ["🎓","En 2016 nos juntamos en la U entre clases, proyectos, apuntes y desvelos. Quién iba a pensar que 10 años después seguiríamos aquí, celebrando una Navidad más y deseando que vengan muchas más."],
+  ["🕯️","El primer brindis de la madrugada va hacia el cielo, por los amigos que se nos adelantaron. Compartimos sueños y risas con ellos, y su lugar sigue reservado en cada historia y en cada 25 de diciembre."],
+  ["🙏","Estoy muy agradecido con ustedes porque, a pesar de no vernos o de vernos poco, fueron increíbles conmigo y siempre he contado con su apoyo. De corazón, gracias por estar ahí."],
+  ["🌙","Ya saben cómo es nuestra tradición: terminando el 24 con la familia, a las 2:00 AM del viernes 25 nos toca reunirnos en casa de Pablo para brindar sin prisa y celebrar una Navidad más."],
+  ["😂","Y como manda la costumbre: volverán las mismas anécdotas de la U contadas como si hubieran pasado ayer, las bromas de siempre y el brindis de madrugada aunque lleguen directo de la cena de Nochebuena. 😂🍻"],
+  ["🎄","De verdad estoy muy agradecido por tenerlos en mi vida. Que esta tradición siga viva, que hoy celebremos una Navidad más y que vengan muchas más juntos, con salud, paz y buena vibra."]
 ];
-var LETTER="Queridos amigos: 🍻🕯️\n\nYa son 10 años desde que hicimos este grupo en la U en 2016. Si uno se detiene a pensarlo un segundo, es increíble todo lo que hemos vivido desde entonces: entregas a última hora, desvelos, bromas, metas cumplidas, ratos difíciles, cambios de etapa y la vida adulta alcanzándonos a todos.\n\nY aun con todo eso, seguimos unidos. Ya pasaron más de 5 Navidades juntándonos cada 25 de diciembre en la casa de Pablo, y cada año valoro más poder sentarme con ustedes, reírnos igual y recordar de dónde venimos.\n\nEste brindis también es para los amigos que ya no están físicamente con nosotros. Su partida dejó un vacío, pero jamás borró todo lo que compartimos. Cada 25 levantamos primero el vaso al cielo en su honor, porque siguen siendo parte de este grupo y de nuestra historia.\n\nEstoy muy agradecido con la vida por haberlos conocido en 2016 y por poder seguir llamándolos mis amigos. Quiero que esta tradición siga viva muchos años más.\n\nLos espero este viernes 25 de diciembre de 2026 a las 2:00 PM en la casa de Pablo, para recordar, agradecer, reír y brindar como se debe.\n\n¡Feliz Navidad, muchachos! ¡Por los 10 años y por los que nos faltan! 🎓🎄🥂";
+var LETTER="Queridos amigos: 🍻🕯️\n\nYa son 10 años desde que hicimos este grupo en la U en 2016. Si uno se detiene a pensarlo un segundo, es increíble todo lo que hemos vivido desde entonces: entregas a última hora, desvelos, bromas, metas cumplidas, ratos difíciles, cambios de etapa y la vida adulta alcanzándonos a todos.\n\nHoy estamos por compartir una Navidad más juntos, y de corazón deseo que vengan muchas más.\n\nQuiero decirles que estoy muy agradecido con ustedes porque, a pesar de no vernos o de vernos poco por el día a día, han sido increíbles conmigo y siempre he contado con su apoyo. Saber que uno tiene amigos así no tiene precio y lo valoro muchísimo.\n\nEste brindis también es para los amigos que ya no están físicamente con nosotros. Su partida dejó un vacío, pero jamás borró todo lo que compartimos. Cada 25 levantamos primero el vaso al cielo en su honor, porque siguen siendo parte de este grupo y de nuestra historia.\n\nGracias de corazón por ser mis amigos y por ayudarnos a mantener viva esta tradición.\n\nLos espero este viernes 25 de diciembre de 2026 a las 2:00 AM en la casa de Pablo, después de la cena de Nochebuena, para recordar, agradecer, reír y brindar como se debe.\n\n¡Feliz Navidad, muchachos! ¡Por una Navidad más y deseando que vengan muchas más! 🎓🎄🥂";
 var opened=0,ctx=null,muted=false,master=null,playing=false,letterRead=false,afterClose=null,gs=null;
 var L=$("lights"),cols=["#ff6b6b","#ffd97d","#ff9f43","#7bed9f","#70a1ff"];
 for(var i=0;i<14;i++){
@@ -300,8 +300,8 @@ function go(){
   for(var i=0;i<24;i++)drop(["🎉","✨","🍻","🎓"],20,34,4);
 }
 var LV=[
-  {goal:10,v:3,sp:850,t:"¡Ronda 1 completada! 🍻",m:"¡Excelente pulso! Tantos años desde la U en 2016 y los reflejos siguen intactos para llegar puntual a las 2:00 PM en casa de Pablo. ¡Vamos por la segunda ronda!"},
-  {goal:16,v:4.8,sp:600,t:"¡Ronda 2 completada! 🏆",m:"¡Salud! Más de 5 Navidades de tradición y seguimos firmes. Ahora entra a ver los recuerdos, el brindis al cielo y la carta que les escribí."}
+  {goal:10,v:3,sp:850,t:"¡Ronda 1 completada! 🍻",m:"¡Excelente pulso! Tantos años desde la U en 2016 y los reflejos siguen intactos para caer puntual a las 2:00 AM en casa de Pablo. ¡Vamos por la segunda ronda!"},
+  {goal:16,v:4.8,sp:600,t:"¡Ronda 2 completada! 🏆",m:"¡Salud! Una Navidad más juntos y deseando que vengan muchas más. Ahora entra a ver los recuerdos, el brindis al cielo y la carta que les escribí."}
 ];
 function blip(f,ty){if(ctx&&!muted)tone(f,ctx.currentTime,.25,.18,ty||"sine")}
 function upd(){if(gs)$("gs").textContent="🍻 "+gs.score+" / "+LV[gs.n].goal}
